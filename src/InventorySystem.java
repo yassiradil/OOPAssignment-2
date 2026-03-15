@@ -111,7 +111,7 @@ public class InventorySystem {
         } while (choice != 0);
     }
 
-    // this method to read integer numbers only ( to avoid any Exception errors)
+    // this method to read integer numbers only (to avoid any Exception errors)
     public static int readInt(Scanner input) {
         while (!input.hasNextInt()) {
             System.out.println("Enter numbers only.");
