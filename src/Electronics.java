@@ -2,7 +2,7 @@ class Electronics extends Product {
 
     private String brand;
 
-    // the constructor
+    // the constructor method
     public Electronics(int id, String name, int quantity, double price, String brand) {
         super(id, name, quantity, price);
         this.brand = brand;
